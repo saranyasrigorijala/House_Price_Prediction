@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predict | House Price Prediction</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <link rel="stylesheet" href="js/script.js">
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">House Price Prediction</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="predict.html">Predict</a>
+                <a href="index.html#about">About</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="prediction-section">
+            <div class="perdiction-heading">
+            <p class="section-label">PREDICT YOUR HOUSE PRICE</p>
+            <h2>Enter Your Property Details</h2>
+            <p>
+                Enter your property details to get an estimated market value in Indian Rupees.
+            </p>
+            <form id="prediction-form">
+                <div class="form-group">
+                    <label for="state">State</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                        <option value="Assam">Assam</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Chhattisgarh">Chhattisgarh</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Jharkhand">Jharkhand</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Manipur">Manipur</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Mizoram">Mizoram</option>
+                        <option value="Nagaland">Nagaland</option>
+                        <option value="Odisha">Odisha</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Sikkim">Sikkim</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Tripura">Tripura</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="West Bengal">West Bengal</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input
+                    type="text"
+                    id="city"
+                    name="City"
+                    placeholder="Enter City"
+                    required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="property-type">Property Type</label>
+                    <select id="property-type" name="Property-type" required>
+                        <option value="">Select Property Type</option>
+                        <option value="Apartment">Apartment</option>
+                        <option value="Independent House">Independent House</option>
+                        <option value="Villa">Villa</option>
+                    </select>
+                    </div>
+                <div class="form-group">
+                    <label for="bhk">BHK</label>
+                    <input 
+                     type="number"
+                     id="bhk"
+                     name="BHK"
+                     min="1"
+                     placeholder="e.g. 2"
+                     required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="area">Area (in sq. ft.)</label>
+                    <input 
+                     type="number"
+                     id="area"
+                     name="Area_in_sq_ft"
+                     min="1"
+                     placeholder="Enter Area in sq. ft."
+                     required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="furnishing-status">Furnishing Status</label>
+                    <select id="furnishing-status" name="Furnishing-status" required>
+                        <option value="">Select Furnishing Status</option>
+                        <option value="Unfurnished">Unfurnished</option>
+                        <option value="Semi-Furnished">Semi-Furnished</option>
+                        <option value="Furnished">Furnished</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="age">Age of Property (in years)</label>
+                    <input 
+                     type="number"
+                     id="propertyage"
+                     name="Age_of_property"
+                     min="0"
+                     placeholder="e.g. 5"
+                     required
+                    >
+                </div>
+                <button type="submit" class="predict-button">
+                    Predict House Price
+                </button>
+            </form>
+            <div id="prediction-result" hidden>
+                <h3>Estimated House Price:</h3>
+                <p id="predicted-price"></p>
+            </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
