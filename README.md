@@ -68,7 +68,7 @@ In this project, we develop a web application as well as train a ML model. So th
 
 **pickle** - Saves the trained ML model.
 
-**Flask** - Connects the web page to python code of the ML model.
+**FastAPI** - Connects the web page to python code of the ML model.
 
 Deployment - The trained ML model is saved using pickle and loaded inside the Flask application so predictions run directly from the web app.
 
