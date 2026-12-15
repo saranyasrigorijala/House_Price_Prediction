@@ -59,3 +59,238 @@ nav{
     letter-spacing: 2px;
     font-size: 14px;
 }
+.hero h1{
+    color: var(--primary);
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-description{
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: var(--text);
+}
+.hero-button{
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+.how-it-works{
+    padding: 80px 7%;
+    background-color: var(--white);
+}
+.section-label{
+    color: var(--accent);
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+.section-heading h2{
+    color: var(--primary);
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+.section-heading p{
+    color: var(--text);
+}
+.step-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.step-card{
+    background-color: var(--background);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #E5EAF0;
+}
+.step-card h3{
+    color: var(--primary);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.step-card p{
+    color: var(--text);
+    font-size: 15px;
+}
+.step-card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    border-color: var(--accent);
+}
+.about{
+    padding: 80px 7%;
+    background-color: var(--background);
+}
+.about-content{
+    max-width: 900px;
+    margin: 0 auto;
+}
+.about-content h2{
+    color: var(--primary);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.about-content p{
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+.footer{
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 7%;
+}
+.footer p{
+    margin: 10px;
+    font-size: 14px;
+}
+.footer .disclaimer{
+    font-size: 12px;
+    color: #D5DFE9;
+    margin-top: 15px;
+}
+@media (max-width: 768px){
+    header{
+        padding: 15px 5%;
+    }
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links{
+        gap:18px;
+        flex-wrap:wrap;
+        justify-content: center;
+    }
+    .hero{
+        padding: 65px 5%;
+    }
+    .hero h1{
+        font-size: 34px;
+    }
+    .hero-description{
+        font-size: 16px;
+    }
+    .how-it-works{
+        padding: 55px 5%;
+    }
+    .step-container{
+        grid-template-columns: 1fr;
+    }
+    .about{
+        padding: 55px 5%;
+    }
+    .about-content h2{
+        font-size: 28px;
+    }
+    .footer{
+        padding: 30px 5%;
+    }
+}
+.prediction-section{
+    padding: 80px 7%;
+    background-color: #F5F7FA;
+}
+.prediction-section h2{
+    color: var(--primary);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.prediction-section p{
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+.prediction-heading{
+    margin-bottom: 30px;
+}
+.prediction-heading h1{
+    color: #142D4E;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+#prediction-form{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+    width: 100%;
+}
+.form-group label{
+    margin-bottom: 8px;
+    font-weight: 600;
+    display:block;
+    color: var(--primary);
+}
+.form-group input, .form-group select{
+    padding: 14px;
+    border: 1px solid #DCE2E8;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: var(--white);
+    width: 100%;
+    color: var(--text);
+}
+.form-group input:focus, .form-group select:focus{
+    outline: none;
+    border-color: var(--accent);
+}
+.predict-button{
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    grid-column: 1 / -1;
+    width: 100%;
+}
+.predict-button:hover{
+    background-color: #117A59;
+}
+#prediction-result{
+    margin-top: 25px;
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #DCE2E8;
+    text-align: center;
+}
+#prediction-result h3{
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+#predicted-price{
+    color: var(--primary);
+    font-size: 28px;
+    font-weight: bold;
+}
+@media (max-width: 768px){
+    #prediction-form{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+    .prediction-section{
+        padding: 40px 5%;
+    }
+    .prediction-heading h1{
+        font-size: 30px;
+    }
+    .predict-button{
+        grid-column: 1;
+    }
+}
