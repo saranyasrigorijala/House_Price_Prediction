@@ -5,29 +5,29 @@ The main goal of the project is to build a machine learning based web applicatio
 In this project, We used Ankush Panday's india_housing_prices.csv dataset which has 2.5 lakh rows and 23 columns.
 
 There are following attributes in the dataset:
-          1.ID
-          2.State
-          3.City
-          4.Locality
-          5.Property_Type
-          6.BHK
-          7.Size_in_SqFt
-          8.Price_in_Lakhs
-          9.Price_per_SqFt
-          10.Year_Built
-          11.Furnished_Status
-          12.Floor_No
-          13.Total_Floors
-          14.Age_of_Property
-          15.Nearby_Schools
-          16.Nearby_Hospitals
-          17.Public_Transport_Accessibility
-          18.Parking_Space
-          19.Security
-          20.Amenities
-          21.Facing
-          22.Owner_Type
-          23.Availability_Status
+          ID
+          State
+          City
+          Locality
+          Property_Type
+          BHK
+          Size_in_SqFt
+          Price_in_Lakhs
+          Price_per_SqFt
+          Year_Built
+          Furnished_Status
+          Floor_No
+          Total_Floors
+          Age_of_Property
+          Nearby_Schools
+          Nearby_Hospitals
+          Public_Transport_Accessibility
+          Parking_Space
+          Security
+          Amenities
+          Facing
+          Owner_Type
+          Availability_Status
 
 
   
