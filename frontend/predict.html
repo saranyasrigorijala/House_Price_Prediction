@@ -22,116 +22,146 @@
     </header>
     <main>
         <section class="prediction-section">
-            <div class="perdiction-heading">
+            <div class="prediction-heading">
             <p class="section-label">PREDICT YOUR HOUSE PRICE</p>
             <h2>Enter Your Property Details</h2>
             <p>
                 Enter your property details to get an estimated market value in Indian Rupees.
             </p>
-            <form id="prediction-form">
-                <div class="form-group">
-                    <label for="state">State</label>
-                    <select id="state" name="state" required>
-                        <option value="">Select State</option>
-                        <option value="Andhra Pradesh">Andhra Pradesh</option>
-                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
-                        <option value="Assam">Assam</option>
-                        <option value="Bihar">Bihar</option>
-                        <option value="Chhattisgarh">Chhattisgarh</option>
-                        <option value="Goa">Goa</option>
-                        <option value="Gujarat">Gujarat</option>
-                        <option value="Haryana">Haryana</option>
-                        <option value="Himachal Pradesh">Himachal Pradesh</option>
-                        <option value="Jharkhand">Jharkhand</option>
-                        <option value="Karnataka">Karnataka</option>
-                        <option value="Kerala">Kerala</option>
-                        <option value="Madhya Pradesh">Madhya Pradesh</option>
-                        <option value="Maharashtra">Maharashtra</option>
-                        <option value="Manipur">Manipur</option>
-                        <option value="Meghalaya">Meghalaya</option>
-                        <option value="Mizoram">Mizoram</option>
-                        <option value="Nagaland">Nagaland</option>
-                        <option value="Odisha">Odisha</option>
-                        <option value="Punjab">Punjab</option>
-                        <option value="Rajasthan">Rajasthan</option>
-                        <option value="Sikkim">Sikkim</option>
-                        <option value="Tamil Nadu">Tamil Nadu</option>
-                        <option value="Telangana">Telangana</option>
-                        <option value="Tripura">Tripura</option>
-                        <option value="Uttar Pradesh">Uttar Pradesh</option>
-                        <option value="Uttarakhand">Uttarakhand</option>
-                        <option value="West Bengal">West Bengal</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="city">City</label>
-                    <input
-                    type="text"
-                    id="city"
-                    name="City"
-                    placeholder="Enter City"
-                    required
-                    >
-                </div>
-                <div class="form-group">
-                    <label for="property-type">Property Type</label>
-                    <select id="property-type" name="Property-type" required>
-                        <option value="">Select Property Type</option>
-                        <option value="Apartment">Apartment</option>
-                        <option value="Independent House">Independent House</option>
-                        <option value="Villa">Villa</option>
-                    </select>
-                    </div>
-                <div class="form-group">
-                    <label for="bhk">BHK</label>
-                    <input 
-                     type="number"
-                     id="bhk"
-                     name="BHK"
-                     min="1"
-                     placeholder="e.g. 2"
-                     required
-                    >
-                </div>
-                <div class="form-group">
-                    <label for="area">Area (in sq. ft.)</label>
-                    <input 
-                     type="number"
-                     id="area"
-                     name="Area_in_sq_ft"
-                     min="1"
-                     placeholder="Enter Area in sq. ft."
-                     required
-                    >
-                </div>
-                <div class="form-group">
-                    <label for="furnishing-status">Furnishing Status</label>
-                    <select id="furnishing-status" name="Furnishing-status" required>
-                        <option value="">Select Furnishing Status</option>
-                        <option value="Unfurnished">Unfurnished</option>
-                        <option value="Semi-Furnished">Semi-Furnished</option>
-                        <option value="Furnished">Furnished</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="age">Age of Property (in years)</label>
-                    <input 
-                     type="number"
-                     id="propertyage"
-                     name="Age_of_property"
-                     min="0"
-                     placeholder="e.g. 5"
-                     required
-                    >
-                </div>
-                <button type="submit" class="predict-button">
-                    Predict House Price
-                </button>
-            </form>
+            
+<form id="prediction-form">
+
+    <div class="form-group">
+        <label for="longitude">Longitude</label>
+        <input
+            type="number"
+            id="longitude"
+            name="longitude"
+            step="any"
+            placeholder="e.g. -122.23"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="latitude">Latitude</label>
+        <input
+            type="number"
+            id="latitude"
+            name="latitude"
+            step="any"
+            placeholder="e.g. 37.88"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="median-house-age">Median House Age</label>
+        <input
+            type="number"
+            id="median-house-age"
+            name="median_house_age"
+            min="0"
+            step="any"
+            placeholder="e.g. 41"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="total-rooms">Total Rooms</label>
+        <input
+            type="number"
+            id="total-rooms"
+            name="total_rooms"
+            min="0"
+            step="any"
+            placeholder="e.g. 880"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="total-bedrooms">Total Bedrooms</label>
+        <input
+            type="number"
+            id="total-bedrooms"
+            name="total_bedrooms"
+            min="0"
+            step="any"
+            placeholder="e.g. 129"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="population">Population</label>
+        <input
+            type="number"
+            id="population"
+            name="population"
+            min="0"
+            step="any"
+            placeholder="e.g. 322"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="households">Households</label>
+        <input
+            type="number"
+            id="households"
+            name="households"
+            min="0"
+            step="any"
+            placeholder="e.g. 126"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="median-income">
+            Median Income (in units of $10,000)
+        </label>
+        <input
+            type="number"
+            id="median-income"
+            name="median_income"
+            min="0"
+            step="any"
+            placeholder="e.g. 8.3252"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="ocean-proximity">Ocean Proximity</label>
+        <select
+            id="ocean-proximity"
+            name="ocean_proximity"
+            required
+        >
+            <option value="">Select Ocean Proximity</option>
+            <option value="<1H OCEAN"><escape><1H OCEAN</escape></option>
+            <option value="INLAND">INLAND</option>
+            <option value="ISLAND">ISLAND</option>
+            <option value="NEAR BAY">NEAR BAY</option>
+            <option value="NEAR OCEAN">NEAR OCEAN</option>
+        </select>
+    </div>
+
+    <button type="submit" class="predict-button">
+        Predict House Value
+    </button>
+
+</form>
+
             <div id="prediction-result" hidden>
-                <h3>Estimated House Price:</h3>
+                <h3>Estimated Median House Value:</h3>
                 <p id="predicted-price"></p>
             </div>
+            <p id="error-message" role="alert" class="error-message" hidden></p>
             </div>
         </section>
     </main>
