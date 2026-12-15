@@ -1,10 +1,21 @@
 
+import pickle
+import pandas as pd
+import numpy as np
+from pathlib import Path
 from typing import Literal
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+with open(BASE_DIR / 'models' / 'model.pkl', 'rb') as file:
+    model = pickle.load(file)
+
+with open(BASE_DIR / 'models' / 'encoder.pkl', 'rb') as file:
+    encoder = pickle.load(file)
 
 app = FastAPI(
     title="California House Price Prediction API",
@@ -56,7 +67,18 @@ def home():
 # Receive California Housing details
 @app.post("/property-details")
 def receive_property(property: PropertyDetails):
+
+    sample = pd.DataFrame([property.model_dump()])
+
+    sample_encoded = encoder.transform(sample[['ocean_proximity']])
+
+    sample_final = np.concatenate((sample_encoded.toarray(),
+        sample[['longitude', 'latitude', 'median_house_age',
+                'total_rooms', 'total_bedrooms', 'population',
+                'households', 'median_income']].values), axis=1)
+
+    predicted_price = model.predict(sample_final)
+
     return {
-        "message": "California housing details received successfully",
-        "property_details": property.model_dump()
+        "predicted_price": round(float(predicted_price[0]), 2)
     }
