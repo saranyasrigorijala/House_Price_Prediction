@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Literal
 
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
@@ -56,13 +57,6 @@ class PropertyDetails(BaseModel):
     ]
 
 
-# Home route
-@app.get("/")
-def home():
-    return {
-        "message": "California House Price Prediction API is running!"
-    }
-
 
 # Receive California Housing details
 @app.post("/property-details")
@@ -82,3 +76,6 @@ def receive_property(property: PropertyDetails):
     return {
         "predicted_price": round(float(predicted_price[0]), 2)
     }
+
+# Serve frontend
+app.mount("/", StaticFiles(directory=BASE_DIR / "frontend", html=True), name="frontend")
